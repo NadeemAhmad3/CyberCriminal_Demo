@@ -12,7 +12,6 @@
 
 - [Overview](#overview)
 - [Features](#features)
-- [Live Demo](#live-demo)
 - [Installation](#installation)
 - [How It Works](#how-it-works)
 - [Educational Objectives](#educational-objectives)
@@ -75,10 +74,6 @@ This project was developed as part of a cybersecurity course assignment titled *
 
 ---
 
-## 🚀 Live Demo
-
-**[View Live Simulation](YOUR_GITHUB_PAGES_URL_HERE)**
-
 ### Quick Start
 1. Open the `index.html` file in any modern browser
 2. Click through each phase to experience the attack
@@ -99,10 +94,10 @@ This project was developed as part of a cybersecurity course assignment titled *
 #### Option 1: Clone Repository
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/operation-blackvault.git
+git clone https://github.com/NadeemAhmad3/CyberCriminal_Demo.git
 
 # Navigate to project directory
-cd operation-blackvault
+cd CyberCriminal_Demo
 
 # Open in browser
 open index.html
@@ -220,13 +215,6 @@ operation-blackvault/
 │
 ├── index.html              # Main HTML file (entire simulation)
 ├── README.md               # This file
-├── LICENSE                 # MIT License
-│
-├── assets/                 # (Optional) Future assets folder
-│   ├── images/            # Screenshots for README
-│   └── docs/              # Additional documentation
-│
-└── .gitignore             # Git ignore file
 ```
 
 ### Single-File Architecture
@@ -263,23 +251,30 @@ The entire simulation is contained in **one HTML file** for:
 ## 📸 Screenshots
 
 ### Phase 1: Reconnaissance
-![Reconnaissance Phase](assets/images/phase1-recon.png)
+<img width="1836" height="952" alt="image" src="https://github.com/user-attachments/assets/9556a1de-d4a5-4c7a-b47b-61d90822b0cb" />
+<img width="1799" height="671" alt="image" src="https://github.com/user-attachments/assets/6b6a47db-df79-4ab2-b0c3-ac4a207d47b3" />
+
 *Attackers research targets on LinkedIn and collect emails*
 
 ### Phase 2: Phishing Attack
-![Phishing Email](assets/images/phase2-phishing.png)
+<img width="1275" height="949" alt="image" src="https://github.com/user-attachments/assets/f23b016d-c400-4cc0-a5b9-cae291f39528" />
+<img width="1846" height="681" alt="image" src="https://github.com/user-attachments/assets/e04c15f4-1ef6-4ace-adfc-2334fec7ff4d" />
 *Convincing spear-phishing email in victim's inbox*
 
 ### Phase 3: Live Encryption
-![Server Infection](assets/images/phase3-infection.png)
+<img width="1830" height="835" alt="image" src="https://github.com/user-attachments/assets/27195de5-9b4d-4eff-acdc-424769df4d2f" />
+<img width="1830" height="867" alt="image" src="https://github.com/user-attachments/assets/41d2a604-bfce-45a0-bbe4-1b2b8d0c0416" />
+
 *Watch servers get infected and encrypted in real-time*
 
 ### Phase 4: Ransom Demand
-![Ransom Note](assets/images/phase4-ransom.png)
+<img width="1833" height="971" alt="image" src="https://github.com/user-attachments/assets/9454395d-f4ce-4fd0-9e91-770b292fa83b" />
+<img width="1835" height="874" alt="image" src="https://github.com/user-attachments/assets/458572a8-41dd-498b-a97a-36bf8e1fdd81" />
+
 *Authentic-looking BlackVault ransomware screen*
 
 ### Phase 5: Defense Strategies
-![Countermeasures](assets/images/phase5-defense.png)
+<img width="1834" height="963" alt="image" src="https://github.com/user-attachments/assets/4f647c50-a17f-4891-9689-da1766d38bb4" />
 *Interactive checklist of 7 critical defenses*
 
 ---
@@ -406,11 +401,10 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ## 📬 Contact
 
 **Project Maintainer**: [Your Name]
-- GitHub: [@YourUsername](https://github.com/YourUsername)
-- Email: your.email@example.com
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
+- GitHub: [@YourUsername](https://github.com/NadeemAhmad3)
+- Email: nadeemahmad2703@gmail.com
+- LinkedIn: [Your Profile](https://www.linkedin.com/in/nadeem-ahmad3/)
 
-**Project Link**: [https://github.com/YourUsername/operation-blackvault](https://github.com/YourUsername/operation-blackvault)
 
 ---
 
@@ -466,10 +460,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 **Made with ❤️ for cybersecurity education**
 
-[Report Bug](https://github.com/YourUsername/operation-blackvault/issues) • [Request Feature](https://github.com/YourUsername/operation-blackvault/issues) • [Documentation](https://github.com/YourUsername/operation-blackvault/wiki)
-
 </div>
 
 ---
 
-*Last Updated: November 2024*
